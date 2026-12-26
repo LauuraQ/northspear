@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Ростов-на-Дону",
+    "region": "Ростовская область",
+    "lat": 47.236389,
+    "lon": 39.713889,
+    "page": "prices.html",
+    "draft": false,
+    "schedule": "rostov.json"
+  },
+  {
+    "name": "Норильск",
+    "region": "Красноярский край",
+    "lat": 69.3535,
+    "lon": 88.2027,
+    "page": "norilsk.html",
+    "draft": true,
+    "schedule": "norilsk.json"
+  },
+  {
+    "name": "Красноярск",
+    "region": "Красноярский край",
+    "lat": 56.03742,
+    "lon": 92.93136,
+    "page": "krasnoyarsk.html",
+    "draft": true,
+    "schedule": "krasnoyarsk.json"
+  }
+]
